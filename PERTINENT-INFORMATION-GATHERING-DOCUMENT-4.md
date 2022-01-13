@@ -26,3 +26,6 @@ However, this science is not limited to coffee beans; food items such as mustard
 In the wine manufacturing process, grapes and berries are sorted like coffee beans. Grape sorting is used to ensure no unripe/green parts to the plant are involved in the wine making process. In the past, manual sorting via sorting tables was used to separate the defective grapes from the more effective grapes. Now, mechanical harvesting provides a higher effectiveness rate compared to manual sorting. At different points in the line, materials are sorted out via several optical sorting machines .Each machine is looking for various materials of differing shapes and sizes.
 
 The berries or grapes can then be sorted accordingly using a camera, a laser, or a form of LED technology with regard to the shape and form of the given fruit. The sorting machine then discards any unnecessary elements.
+
+
+reference-https://en.wikipedia.org/wiki/Optical_sorting
