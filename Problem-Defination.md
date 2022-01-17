@@ -1,5 +1,5 @@
 ## Need Statement:
-There is a used to sort different items on their shapes, sizes, colours etc...
+There is a need to sort different items on their shapes, sizes, colours etc...
 
 ### 1.1 Question And Answers:-->
                                               Table 1: Questions and answers
@@ -15,7 +15,15 @@ There is a used to sort different items on their shapes, sizes, colours etc...
 |07|Should the Machine be user Friendly|User Friendly|Objective|
 |08|What should be the battery backup in case of power cut|2-3Hrs|Constraint|
 |09|Can the components that are used in Machine are recycled or reused|Reused|Objective|
-|10|What are the features are expected|Bottle Cap Sorted Calculated,Clean and Hygienic,Sense bottle caps,Defective caps seperated,Alert/Beeps After Completion,Extra Storage,Alert Sortage of caps,Notify filled Containers,Indication(On or Off)|Function|
+|10|What are the features expected|1.Bottle Cap Sorted Calculated|Function|
+|||2.Clean and Hygienic|Function|
+|||3.Sense bottle caps|Function|
+|||4.Defective caps seperated|Function|
+|||5.Alert/Beeps After Completion|Function|
+|||6.Extra Storage|Function|
+|||7.Alert Sortage of caps|Function|
+|||8.Notify filled Containers|Function|
+|||9.Indication(On or Off)|Function|
 |11|What is the suitable Temperature the Machine Shoulb be used|At Room Temperature|Objective|                            
 |12|What should be the cost of the machine|5000 Rs|Constraint|
 |13|Should the process be repeated or stop|Recursive(Repeated)|Objective|
