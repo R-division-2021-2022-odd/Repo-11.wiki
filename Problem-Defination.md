@@ -6,16 +6,72 @@ There is a used to sort different items on their shapes, sizes, colours etc...
 
 |SI.NO|Questions|Answers|Objective/Fucntion/Constraint|
 |-----|---------|-------|-----------------------------|
-|01| Should the machine be Automatic or Manual|
-|02|Machine should be fixed or portable|
-|03|what should be the maximum weight of the machine|
-|04|What should be the size of the Machine|
-|05|How many bottle caps should be segregated per Minute|
-|06|What should be the size of the bottle cap used|
-|07|Should the Machine be user Friendly|
-|08|What should be the battery backup in case of power cut|
-|09|Can the components that are used in Machine are recycled or reused|
-|10|What are the features are expected|
-|11|What should be the cost of the machine|
+|01| Should the machine be Automatic or Manual|Semi-Automatic|Objective|
+|02|Machine should be fixed or portable|Portable|Objective|
+|03|what should be the maximum weight of the machine|Less than 5Kg|Constraint|
+|04|What should be the size of the Machine||Constraint|
+|05|How many bottle caps should be segregated per Minute|3-4|Constraint|
+|06|What should be the size of the bottle cap used|sizes may vary|Objective|
+|07|Should the Machine be user Friendly|User Friendly|Objective|
+|08|What should be the battery backup in case of power cut|2-3Hrs|Constraint|
+|09|Can the components that are used in Machine are recycled or reused|Reused|Objective|
+|10|What are the features are expected|Bottle Cap Sorted Calculated,Clean and Hygienic,Sense bottle caps,Defective caps seperated,Alert/Beeps After Completion,Extra Storage,Alert Sortage of caps,Notify filled Containers,Indication(On or Off)|Function|
+|11|What is the suitable Temperature the Machine Shoulb be used|At Room Temperature|Objective|                            
+|12|What should be the cost of the machine|5000 Rs|Constraint|
+|13|Should the process be repeated or stop|Recursive(Repeated)|Objective|
+
+### 1.2 Basic Survey and requirements
+                                        Table 2: Observation from a literature survey
+
+|SI NO|Observation from Surveys|Requirements|
+|-----|------------------------|------------|
+|01|No of Operation|The machine should work fine atleast 7 to 10 attempts|
+|02|Weight of Machine|It should be easy to carry and transportable|
+|03|Cost|Machine should be built or done with Minimum Budget|
+|04|No of Caps sorted|The Machine should be sorted 6 caps per minute|
+|05|Materials to be used|Materials used to build, must be non-toxic and light weight|
+
+### 1.3 Identifying Client's Objectives
+***
+Step 1: Prepare a list of design objectives
+
+                           Table 3: Objectives identified
+
+|SI NO|Objectives|
+|-----|----------|
+|01|Machine should be semi-automatic|
+|02|Machine should be portable|
+|03|Machine should be Hygienic|
+|04|Machine should be user friendly|
+|05|Size of the cap may vary|
+|06|Machine should be recursive|
+|07|Machine should be Adaptable at Room Temp|
+
+### Problem definition 1.1 :-
+
+Design a Machine which is Automatic, Portable. It should sort the cap of varing size. It should be user freindly & Hygienic Machine should be recursive & should be adaptable at Room Temt.
+
+### 1.4 Identify constraints 
+Step 1: Prepare a list of design constraints
+
+                                  Table 4: Identified Constraints
+
+|SI NO|Constraints|
+|-----|-----------|
+|01|Machine should be less than 5Kg|
+|02||
+|03|Machine should cost within 5000Rs|
+|04|6 Cap should be sorted per Min|
+|05|Machine should have 2-3 Hours power backup|
+
+### Problem definition 1.2 :-
+
+Design a Machine which is Automatic, Portable. It should sort the cap of varing size. It should be user freindly & Hygienic Machine should be recursive & should be adaptable at Room Temt.
+
+
+
+
+
+ 
 
 
