@@ -9,7 +9,7 @@ There is a need to sort different items on their shapes, sizes, colours etc...
 |01| Should the machine be Automatic or Manual|Semi-Automatic|Objective|
 |02|Machine should be fixed or portable|Portable|Objective|
 |03|what should be the maximum weight of the machine|Less than 5Kg|Constraint|
-|04|What should be the size of the Machine||Constraint|
+|04|What should be the size of the Machine|2ft*2ft*2ft|Constraint|
 |05|How many bottle caps should be segregated per Minute|3-4|Constraint|
 |06|What should be the size of the bottle cap used|sizes may vary|Objective|
 |07|Should the Machine be user Friendly|User Friendly|Objective|
