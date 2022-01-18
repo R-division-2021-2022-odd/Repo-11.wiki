@@ -24,7 +24,7 @@ There is a need to sort different items on their shapes, sizes, colours etc...
 |||7.Alert Sortage of caps|Function|
 |||8.Notify filled Containers|Function|
 |||9.Indication(On or Off)|Function|
-|11|What is the suitable Temperature the Machine Shoulb be used|At Room Temperature|Objective|                            
+|11|What is the suitable Temperature the Machine Should be used|At Room Temperature|Objective|                            
 |12|What should be the cost of the machine|5000 Rs|Constraint|
 |13|Should the process be repeated or stop|Recursive(Repeated)|Objective|
 
