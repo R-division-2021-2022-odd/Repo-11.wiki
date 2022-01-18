@@ -67,14 +67,14 @@ Step 1: Prepare a list of design constraints
 |SI NO|Constraints|
 |-----|-----------|
 |01|Machine should be less than 5Kg|
-|02||
+|02|Machine sold have 2ftx2ftx2ft|
 |03|Machine should cost within 5000Rs|
 |04|6 Cap should be sorted per Min|
 |05|Machine should have 2-3 Hours power backup|
 
 ### Problem definition 1.2 :-
 
-Design a Machine which is Automatic, Portable. It should sort the cap of varing size. It should be user freindly & Hygienic Machine should be recursive & should be adaptable at Room Temt.It should weight Aroun 5Kg & costs atleast 5000Rs. With dimensions & caps should be sorted per Min & should have 2-3 Hrs Power back up.
+Design a Machine which is Automatic, Portable. It should sort the cap of varing size. It should be user freindly & Hygienic Machine should be recursive & should be adaptable at Room Temt.It should weight Aroun 5Kg & costs atleast 5000Rs. With dimensions 2ftx2ftx2ft & caps should be sorted per Min & should have 2-3 Hrs Power back up.
 
 ### 1.5 Establish Functions
 Step 1: Prepare a list of design functions
@@ -92,7 +92,7 @@ Step 1: Prepare a list of design functions
 |07|It should have Manual Indication(On or Off)|
 
 ### Problem definition 1.3 :-
-Design a Machine which is Automatic, Portable. It should sort the cap of varing size. It should be user freindly & Hygienic Machine should be recursive & should be adaptable at Room Temt.It should weight Aroun 5Kg & costs atleast 5000Rs. With dimensions & caps should be sorted per Min & should have 2-3 Hrs Power back up.The Machine should be able to perform various functions like it should calculate the no of caps sorted sense the bottle caps, provide Alert/Beeps after completion of process and should separate defective caps. It should have Extra storage & Notify when the containers are filled & Should have Manual indications(On or Off).
+Design a Machine which is Automatic, Portable. It should sort the cap of varing size. It should be user freindly & Hygienic Machine should be recursive & should be adaptable at Room Temt.It should weight Aroun 5Kg & costs atleast 5000Rs. With dimensions 2ftx2ftx2ft & caps should be sorted per Min & should have 2-3 Hrs Power back up.The Machine should be able to perform various functions like it should calculate the no of caps sorted sense the bottle caps, provide Alert/Beeps after completion of process and should separate defective caps. It should have Extra storage & Notify when the containers are filled & Should have Manual indications(On or Off).
 
 
 
