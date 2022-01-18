@@ -67,7 +67,7 @@ Step 1: Prepare a list of design constraints
 |SI NO|Constraints|
 |-----|-----------|
 |01|Machine should be less than 5Kg|
-|02|Machine sold have 2ftx2ftx2ft|
+|02|Machine should have 2ftx2ftx2ft|
 |03|Machine should cost within 5000Rs|
 |04|6 Cap should be sorted per Min|
 |05|Machine should have 2-3 Hours power backup|
