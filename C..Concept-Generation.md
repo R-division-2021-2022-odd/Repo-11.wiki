@@ -1,4 +1,4 @@
-### 1.5 Establish Functions
+### 2.0 Establish Functions
 Step 1: Prepare a list of design functions
 
                                 Table 5: Identified Functions
@@ -13,7 +13,7 @@ Step 1: Prepare a list of design functions
 |06|Machine should Notify filled containers|
 |07|It should have Manual Indication(On or Off)|
 
-### Problem definition 1.3 :-
+### Problem definition 2.1 :-
 Design a Machine which is Automatic, Portable. It should sort the cap of varing size. It should be user freindly & Hygienic Machine should be recursive & should be adaptable at Room Temt.It should weight Aroun 5Kg & costs atleast 5000Rs. With dimensions 2ftx2ftx2ft & caps should be sorted per Min & should have 2-3 Hrs Power back up.The Machine should be able to perform various functions like it should calculate the no of caps sorted sense the bottle caps, provide Alert/Beeps after completion of process and should separate defective caps. It should have Extra storage & Notify when the containers are filled & Should have Manual indications(On or Off).
 
 ***
@@ -22,7 +22,7 @@ Design a Machine which is Automatic, Portable. It should sort the cap of varing 
 
 ### 2.1 Function Tree
 
-![](https://i.ibb.co/cbtzkK8/IMG-20220122-210338.jpg)
+![](https://i.ibb.co/7b5B7nr/bd02eb3e-2214-4006-a3e3-ff5980c961af.jpg)
 
 Fig 2.1:- Fuction Tree of Bottle Cap Sorting Machine
 
@@ -67,3 +67,26 @@ Fig.3 Concept Design 3
 ![](https://i.ibb.co/MkJsQxR/3c7666cf-648e-4417-855b-96cdcd2ecb39.jpg)
 
 Fig.4 Concept Design 4
+
+***
+
+
+# 3.1 Assign Weights to the Objectives
+
+|SI NO|Objectives|Weights|
+|-----|----------|-------|
+|01|Semi-Automatic|02|
+|02|Portable|05|
+|03|Hygienic|01|
+|04|Size Of Group|10|
+|05|Recursive|08|
+|06|Adaptability|06|
+|07|Durability|07|
+
+# 3.2 PUGH Chart
+
+|SI NO| Design Objectives|Robotic Arm Sorting Machine|Push Out Sense sorter Machine|Motor Cap Sorter Machine|Automatic Lead Sealing Machine|
+|-----|------------------|---------------------------|-----------------------------|------------------------|------------------------------|
+
+
+
