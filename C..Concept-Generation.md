@@ -149,10 +149,38 @@ Fig.4 Concept Design 4
 |03|Defective Cap Sorting Unit|
 |04|Indication Unit|
 
+***
 
 
 # 3.6 Interaction Details
 
+## 1.CAP SORTING UNIT
+|**User Input Selection**|**Pattern Selection**|**Direction & Speed Section**|
+|--------------------|-----------------|-------------------------|
+|Spatial|NO|NO|
+|Data|YES|YES|
+|Material|NO|NO| 
+
+## 2.COUNTING UNIT
+|**User Input Selection**|**Pattern Selection**|**Direction & Speed Section**|
+|--------------------|-----------------|-------------------------|
+|Spatial|NO|NO|
+|Data|YES|YES|
+|Material|NO|NO|
+
+## 3.DEFECTIVE CAP SORTING UNIT
+|**User Input Selection**|**Pattern Selection**|**Direction & Speed Section**|
+|--------------------|-----------------|-------------------------|
+|Spatial|NO|NO|
+|Data|YES|YES|
+|Material|NO|NO|
+
+## 4.INDICATION UNIT
+|**User Input Selection**|**Pattern Selection**|**Direction & Speed Section**|
+|--------------------|-----------------|-------------------------|
+|Spatial|NO|NO|
+|Data|NO|NO|
+|Material|YES|YES|
 
 
 
