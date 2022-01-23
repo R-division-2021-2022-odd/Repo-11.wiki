@@ -77,11 +77,12 @@ Fig.4 Concept Design 4
 |-----|----------|-------|
 |01|Semi-Automatic|02|
 |02|Portable|05|
-|03|Hygienic|01|
+|03|Cost|06|
 |04|Size Of Group|10|
 |05|Recursive|08|
 |06|Adaptability|06|
 |07|Durability|07|
+|08|Hygienic|01|
 
 # 3.2 PUGH Chart
 
