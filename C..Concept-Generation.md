@@ -22,7 +22,7 @@ Design a Machine which is Automatic, Portable. It should sort the cap of varing 
 
 ### 2.1 Function Tree
 
-![](https://i.ibb.co/7b5B7nr/bd02eb3e-2214-4006-a3e3-ff5980c961af.jpg)
+![](https://i.ibb.co/SwFds4H/FUNCTION-CHART.png)
 
 Fig 2.1:- Fuction Tree of Bottle Cap Sorting Machine
 
