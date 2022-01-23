@@ -138,6 +138,17 @@ Fig.4 Concept Design 4
 
 # 3.4 Functional Clustering
 
+![](https://i.ibb.co/3W5PW7K/FUNCTION-CLUSTER.png)
+
+# 3.5 Subsystem List
+
+|SI NO|Subsystem|
+|-----|---------|
+|01|Cap Sorting Unit|
+|02|Counting Unit|
+|03|Defective Cap Sorting Unit|
+|04|Indication Unit|
+
 
 
 
