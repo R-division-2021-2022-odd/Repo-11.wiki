@@ -93,8 +93,10 @@ Fig.4 Concept Design 4
 
 # 3.3 Justification For The Given Scores:---
 
-|SI NO|Design Name|Objective|Justification For The Given Score|
-|-----|-----------|---------|---------------------------------|
+|SI NO|Design Name|Objective|Score Alloted|Justification For The Given Score|
+|-----|-----------|---------|-------------|---------------------------------|
+|01|Centrifugal Sorter|Semi-Automatic|Datum|-------------------------------------|
+                                     
 
 
 
