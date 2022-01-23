@@ -78,7 +78,7 @@ Fig.4 Concept Design 4
 |01|Semi-Automatic|02|
 |02|Portable|05|
 |03|Cost|06|
-|04|Size Of Group|10|
+|04|Size Of Cap|10|
 |05|Recursive|08|
 |06|Adaptability|06|
 |07|Durability|07|
@@ -86,8 +86,7 @@ Fig.4 Concept Design 4
 
 # 3.2 PUGH Chart
 
-|SI NO| Design Objectives|Robotic Arm Sorting Machine|Push Out Sense sorter Machine|Motor Cap Sorter Machine|Automatic Lead Sealing Machine|
-|-----|------------------|---------------------------|-----------------------------|------------------------|------------------------------|
+![](https://i.ibb.co/VLjBdXD/2022-01-23-5.png)
 
 
 
