@@ -96,6 +96,37 @@ Fig.4 Concept Design 4
 |SI NO|Design Name|Objective|Score Alloted|Justification For The Given Score|
 |-----|-----------|---------|-------------|---------------------------------|
 |01|Centrifugal Sorter|Semi-Automatic|Datum|-------------------------------------|
+|||Portable|Datum|-------------------------------------|
+|||Cost|Datum|-------------------------------------|
+|||Size Of Cap|Datum|-------------------------------------|
+|||Recursive|Datum|-------------------------------------|
+|||Adaptability|Datum|-------------------------------------|
+|||Durability|Datum|-------------------------------------|
+|||Hygienic|Datum|-------------------------------------|
+|02|Robotic Arm Sorter|Semi-Automatic|2||
+|||Portable|-10||
+|||Cost|-6||
+|||Size Of Cap|10||
+|||Recursive|-8||
+|||Adaptibility|6||
+|||Durability|7||
+|||Hygienic|1||
+|03|Automatic Pushout Sorter|Semi-automatic|2||
+|||Portable|-5||
+|||Cost|6||
+|||Size Of Cap|20||
+|||Recursive|8||
+|||Adaptibility|0||
+|||Durability|7||
+|||Hygienic|1||
+|04|Waterfall Cap Sorter|Semi-automatic|-2|
+|||Portable|10||
+|||Cost|-12||
+|||Size Of Cap|10||
+|||Recursive|-8||
+|||Adaptibility|12||
+|||Durability|7||
+|||Hygienic|1||
                                      
 
 
