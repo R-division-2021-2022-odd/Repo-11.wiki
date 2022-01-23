@@ -84,9 +84,18 @@ Fig.4 Concept Design 4
 |07|Durability|07|
 |08|Hygienic|01|
 
+
 # 3.2 PUGH Chart
 
 ![](https://i.ibb.co/VLjBdXD/2022-01-23-5.png)
+
+
+
+# 3.3 Justification For The Given Scores:---
+
+|SI NO|Design Name|Objective|Justification For The Given Score|
+|-----|-----------|---------|---------------------------------|
+
 
 
 
