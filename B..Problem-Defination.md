@@ -56,7 +56,7 @@ Step 1: Prepare a list of design objectives
 
 ### Problem definition 1.1 :-
 
-Design a Machine which is Automatic, Portable. It should sort the cap of varing size. It should be user freindly & Hygienic Machine should be recursive & should be adaptable at Room Temt.
+Design a Machine which is Semi-Automatic, Portable. It should sort the cap of varing size. It should be user freindly & Hygienic Machine should be recursive & should be adaptable at Room Temt.
 
 ### 1.4 Identify constraints 
 Step 1: Prepare a list of design constraints
@@ -73,7 +73,7 @@ Step 1: Prepare a list of design constraints
 
 ### Problem definition 1.2 :-
 
-Design a Machine which is Automatic, Portable. It should sort the cap of varing size. It should be user freindly & Hygienic Machine should be recursive & should be adaptable at Room Temt.It should weight Aroun 5Kg & costs atleast 5000Rs. With dimensions 2ftx2ftx2ft & caps should be sorted per Min & should have 2-3 Hrs Power back up.
+Design a Machine which is Semi-Automatic, Portable. It should sort the cap of varing size. It should be user freindly & Hygienic Machine should be recursive & should be adaptable at Room Temt.It should weight Aroun 5Kg & costs atleast 5000Rs. With dimensions 2ftx2ftx2ft & caps should be sorted per Min & should have 2-3 Hrs Power back up.
 
 
 
