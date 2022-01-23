@@ -95,38 +95,38 @@ Fig.4 Concept Design 4
 
 |SI NO|Design Name|Objective|Score Alloted|Justification For The Given Score|
 |-----|-----------|---------|-------------|---------------------------------|
-|01|Centrifugal Sorter|Semi-Automatic|Datum|-------------------------------------|
-|||Portable|Datum|-------------------------------------|
-|||Cost|Datum|-------------------------------------|
-|||Size Of Cap|Datum|-------------------------------------|
-|||Recursive|Datum|-------------------------------------|
-|||Adaptability|Datum|-------------------------------------|
-|||Durability|Datum|-------------------------------------|
-|||Hygienic|Datum|-------------------------------------|
-|02|Robotic Arm Sorter|Semi-Automatic|2||
-|||Portable|-10||
-|||Cost|-6||
-|||Size Of Cap|10||
-|||Recursive|-8||
-|||Adaptibility|6||
-|||Durability|7||
-|||Hygienic|1||
-|03|Automatic Pushout Sorter|Semi-automatic|2||
-|||Portable|-5||
-|||Cost|6||
-|||Size Of Cap|20||
-|||Recursive|8||
-|||Adaptibility|0||
-|||Durability|7||
-|||Hygienic|1||
-|04|Waterfall Cap Sorter|Semi-automatic|-2|
-|||Portable|10||
-|||Cost|-12||
-|||Size Of Cap|10||
-|||Recursive|-8||
-|||Adaptibility|12||
-|||Durability|7||
-|||Hygienic|1||
+|01|Centrifugal Sorter|Semi-Automatic|Datum|-----------------------------------------------------------------------------------------------------|
+|||Portable|Datum|-----------------------------------------------------------------------------------------------------|
+|||Cost|Datum|-----------------------------------------------------------------------------------------------------|
+|||Size Of Cap|Datum|-----------------------------------------------------------------------------------------------------|
+|||Recursive|Datum|-----------------------------------------------------------------------------------------------------|
+|||Adaptability|Datum|-----------------------------------------------------------------------------------------------------|
+|||Durability|Datum|-----------------------------------------------------------------------------------------------------|
+|||Hygienic|Datum|-----------------------------------------------------------------------------------------------------|
+|02|Robotic Arm Sorter|Semi-Automatic|2|As compared to Datum the Machine is Partially Automatic|
+|||Portable|-10|This Specific Design is bit difficult to handle.So needs to be placed such as to avoid Damages|
+|||Cost|-6|This Machine is Bit Expensive|
+|||Size Of Cap|10|The Machine can sort variable size of caps|
+|||Recursive|-8|This Machine doesn't work recursively|
+|||Adaptibility|6|It is Adaptable at Room Temp.|
+|||Durability|7|As Compared to the Datum it is more Durable|
+|||Hygienic|1|The Model Requires Good and more Maintainance|
+|03|Automatic Pushout Sorter|Semi-automatic|2|As compared to Datum the Machine is Partially Automatic|
+|||Portable|-5|This Specific Design is bit difficult to handle.So needs to be placed such as to avoid Damages|
+|||Cost|6|The Machine is Less Expensive|
+|||Size Of Cap|20|As compared to the Datum it can sort more number of caps and different sizes of caps|
+|||Recursive|8|It is highly recursive|
+|||Adaptibility|0|As compared to Datum it may or may not Adapt|
+|||Durability|7|This Machine is Highly Durable|
+|||Hygienic|1|The Model Requires Good Maintainance|
+|04|Waterfall Cap Sorter|Semi-automatic|-2|The Machine is Totally Automatic|
+|||Portable|10|It is easy to handle|
+|||Cost|-12|This Machine is Highly Expensive|
+|||Size Of Cap|10|The Machine can sort variable size of caps|
+|||Recursive|-8|This Machine doesn't work repeatedly|
+|||Adaptibility|12|Adaptable at Any Room Temp.|
+|||Durability|7|This Machine is Highly Durable|
+|||Hygienic|1|The Model Requires Good Maintainance|
 
 ***
 
