@@ -154,28 +154,28 @@ Fig.4 Concept Design 4
 
 # 3.6 Interaction Details
 
-## 1.CAP SORTING UNIT
+## 3.6.1CAP SORTING UNIT
 |**User Input Selection**|**Pattern Selection**|**Direction & Speed Section**|
 |--------------------|-----------------|-------------------------|
 |Spatial|NO|NO|
 |Data|YES|YES|
 |Material|NO|NO| 
 
-## 2.COUNTING UNIT
+## 3.6.2COUNTING UNIT
 |**User Input Selection**|**Pattern Selection**|**Direction & Speed Section**|
 |--------------------|-----------------|-------------------------|
 |Spatial|NO|NO|
 |Data|YES|YES|
 |Material|NO|NO|
 
-## 3.DEFECTIVE CAP SORTING UNIT
+## 3.6.3DEFECTIVE CAP SORTING UNIT
 |**User Input Selection**|**Pattern Selection**|**Direction & Speed Section**|
 |--------------------|-----------------|-------------------------|
 |Spatial|NO|NO|
 |Data|YES|YES|
 |Material|NO|NO|
 
-## 4.INDICATION UNIT
+## 3.6.4INDICATION UNIT
 |**User Input Selection**|**Pattern Selection**|**Direction & Speed Section**|
 |--------------------|-----------------|-------------------------|
 |Spatial|NO|NO|
