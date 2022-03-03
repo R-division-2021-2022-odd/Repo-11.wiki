@@ -14,18 +14,19 @@ A= Acceleration
 D= Diameter
 
 REQUIRED INFORMATION :-
-RATED RPM AT 12 V	RATED TORQUE IN Kg - Cm AT 12 V
-1000	0.12
-500	0.25
-300	0.35
-200	0.5
-150	0.8
-100	1.2
-60	2
-30	4
-15	8
-10	12
-3.5	30
+|RATED RPM AT 12 V|	RATED TORQUE IN Kg - Cm AT 12 V|
+|-----------------|------------------------------------|
+|1000|0.12|
+|500|0.25|
+|300|0.35|
+|200|0.5|
+|150|0.8|
+|100|1.2|
+|60|2|
+|30|4|
+|15|8|
+|10|12|
+|3.5|30|
 MATERIAL 1	MATERIAL 2	COEFFECIENT OF FRICTION
 Aluminum	Aluminum	1.05
 Aluminum	Steel	0.45
